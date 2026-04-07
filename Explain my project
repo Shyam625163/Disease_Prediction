@@ -1,0 +1,147 @@
+# 🏥 Disease Prediction Web App (Streamlit)
+
+A beginner-friendly **Healthcare Prediction Web Application** built using **Streamlit** and **Pandas**.
+This project predicts possible diseases based on user inputs and dataset averages.
+
+> ⚠️ **Note:** This project is for educational purposes only. Always consult a doctor for medical advice.
+
+---
+
+## 🚀 Features
+
+* ❤️ **Heart Disease Prediction**
+* 🩸 **Diabetes Prediction**
+* 👁️ **Eye Disease Detection**
+* 📊 **Graph Representation of Dataset**
+* 📋 **Filtered Data Table View**
+
+---
+
+## 🧠 How It Works
+
+* The app uses a **healthcare dataset** (`cleaned_healthcare_dataset.csv`)
+* It calculates **average values** (like BP, cholesterol, glucose, BMI)
+* Based on user inputs + symptoms:
+
+  * Compares with dataset averages
+  * Predicts **High Risk / Low Risk**
+* Displays:
+
+  * Prediction result
+  * Basic description
+  * Suggested guidance
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 🐍
+* Streamlit 🌐
+* Pandas 📊
+
+---
+
+## 📂 Project Structure
+
+```
+📁 Disease-Prediction-App
+│── app.py
+│── cleaned_healthcare_dataset.csv
+│── README.md
+```
+
+---
+
+## ▶️ How to Run the Project
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/disease-prediction-app.git
+```
+
+2. Navigate to project folder:
+
+```bash
+cd disease-prediction-app
+```
+
+3. Install dependencies:
+
+```bash
+pip install streamlit pandas
+```
+
+4. Run the app:
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots here for better presentation)
+
+---
+
+## 📊 Modules Explained
+
+### ❤️ Heart Disease
+
+* Inputs: Age, BP, Cholesterol, Chest Pain, Fatigue
+* Output: Risk level based on dataset averages
+
+### 🩸 Diabetes
+
+* Inputs: Glucose, BMI, Symptoms
+* Output: High/Low risk
+
+### 👁️ Eye Disease
+
+* Inputs: Vision issues, redness, itching
+* Output: Possible disease detection
+
+### 📊 Graph Section
+
+* Shows disease distribution by gender
+
+### 📋 Data Table
+
+* Filter dataset by disease type
+* Shows total patient count
+
+---
+
+## ⚠️ Disclaimer
+
+This system:
+
+* ❌ Does NOT provide medical diagnosis
+* ❌ Uses simple dataset logic (not ML model)
+* ✔️ Is only for learning and demonstration
+
+Always consult a qualified healthcare professional.
+
+---
+
+## 🙌 Future Improvements
+
+* 🤖 Machine Learning Model Integration
+* 🔐 User Login System
+* 📱 Mobile Responsive UI
+* 🎙️ Voice Assistant (Smile AI)
+* 🌐 Deployment on cloud
+
+---
+
+## 👨‍💻 Author
+
+* Your Name
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!

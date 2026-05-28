@@ -1,16 +1,4 @@
-# Beginner Level Disease Prediction App using Streamlit (Dataset Based)
-# College Project - using Dataset
-# NOTE: Educational purpose only. Consult a doctor. 
 
-
-
-# This webpage create by using streamlit and pandas to predict diseases based on symptoms and dataset averages. 
-# It includes heart disease, diabetes, and eye disease predictions with user inputs for better accuracy. Always consult 
-# a healthcare professional for medical advice.
-
-
-
-# Import necessary libraries
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
@@ -18,8 +6,8 @@ import matplotlib.pyplot as plt
 
 
 df=pd.read_csv("cleaned_healthcare_dataset.csv")
-# ---------------- LOAD DATASET ----------------
-@st.cache_data #This is use for cleaning the load dataset.
+
+@st.cache_data 
 def load_data():
     try:
         df = pd.read_csv("cleaned_healthcare_dataset.csv")
@@ -29,19 +17,15 @@ def load_data():
 
 data = load_data()
 
-# ---------------- APP TITLE ----------------
 st.title("This is collage project. Disease Prediction webpage using dataset")
 st.write("This is educational purposes only. Consult a doctor.")
 
-# ---------------- SIDEBAR ----------------
 st.sidebar.title("Select Disease")
 disease_option = st.sidebar.selectbox(
     "Choose Disease",
     ("Heart Disease", "Diabetes", "Eye Disease", "Graph Representation", "Data Table")
 )
 
-# ---------------- HEART DISEASE ----------------
-# This section is heart disease prediction based on dataset averages and symptoms. Added more symptom inputs for better prediction.
 if disease_option == "Heart Disease":
     st.header("Heart Disease Prediction")
 
@@ -64,8 +48,6 @@ if disease_option == "Heart Disease":
             st.write("Description: Values within normal dataset range.")
             st.write("Suggested Medicines: Maintain healthy lifestyle.")
 
-# ---------------- DIABETES ----------------
-# This section is diabetes prediction based on dataset averages and symptoms. Added more symptom inputs for better prediction.
 elif disease_option == "Diabetes":
     st.write("This is trial. Always consult a doctor.")
     st.header("Diabetes Prediction (Sugar Test)")
@@ -88,8 +70,6 @@ elif disease_option == "Diabetes":
             st.write("Description: Normal values.")
             st.write("Suggested Medicines: Healthy diet and exercise.")
 
-# ---------------- EYE DISEASE ----------------
-# Added more symptom inputs
 elif disease_option == "Eye Disease":
     st.header("Eye Disease Prediction")
 
@@ -109,7 +89,6 @@ elif disease_option == "Eye Disease":
             st.write("Suggested Medicines: None required.")
 
 
-#--------------Graph Representation----------
 elif disease_option=="Graph Representation":
     st.header("Graph Representation of Dataset")
     gender_option = st.selectbox("Select Gender", data['gender'].unique())
@@ -123,16 +102,13 @@ elif disease_option=="Graph Representation":
         st.warning("No data available for selected filter")
 
 
-# ---------------- DATA TABLE ----------------
 
-# This part is show tha usage of dataset 
 elif disease_option == "Data Table":
     st.header("Healthcare Dataset")
     disease=st.selectbox("Select disease type", data['disease'].unique())
     filtered_data = data[data['disease'] == disease]
     st.write("Filtered Data", filtered_data)
 
-# This part is count which disease type are selected
     if disease in data['disease'].unique(): 
         #disease = st.selectbox("Select Disease", data['disease'].unique())
         #filtered_df = data[data['disease'] == disease]
@@ -140,6 +116,5 @@ elif disease_option == "Data Table":
         st.subheader(f"Total Persons : {total_count}")
 
 
-# ---------------- FOOTER ----------------
 st.write("-----------------------------------")
 st.write("This is only a Machine prediction Don't rely on it completely. Always consult a doctor.")
